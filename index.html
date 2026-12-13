@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07060c" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="سوكا" />
+    <title>سوكا — سكرتيرة يمنى الصوتية</title>
+    <meta
+      name="description"
+      content="سوكا، مساعدة يمنى في الشغل واستقبال العملاء. بتفكر في المحتوى والردود، وبتسجل طلب العميل وبياناته من غير وعود بسعر أو معاد."
+    />
+    <meta property="og:title" content="سوكا — سكرتيرة يمنى الصوتية" />
+    <meta
+      property="og:description"
+      content="سوكا بتساعد يمنى في المحتوى والتنظيم، وبتستقبل العملاء من غير ما توعد بسعر أو معاد."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_EG" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="field" aria-hidden="true"></div>
+    <main>
+      <aside class="hint" data-install-hint hidden>
+        <p>على الآيفون: من سفاري اضغطي مشاركة، وبعدين إضافة إلى الشاشة الرئيسية.</p>
+        <button class="hint-dismiss" type="button" data-install-dismiss>تمام</button>
+      </aside>
+
+      <section class="panel hero-panel">
+        <header class="hero">
+          <div class="holo" data-holo role="img" aria-label="نواة سوكا، حضور ذكاء هولوغرامي">
+            <div class="core-glow" aria-hidden="true"></div>
+            <canvas class="core" data-core></canvas>
+          </div>
+          <p class="badge">
+            <span class="dot" aria-hidden="true"></span>
+            متاحة للرد باللهجة المصرية
+          </p>
+          <p class="call-state" data-call-state hidden>المكالمة شغالة مع سوكا</p>
+          <h1>سوكا</h1>
+          <p class="sub">مساعدة يمنى في الشغل، واستقبال العملاء</p>
+          <p class="modes">مع يمنى: أفكار ومحتوى، سكريبتات، ردود وعروض، وتنظيم اليوم. مع العملاء: بتسجل الطلب وبيانات التواصل، من غير وعود بسعر أو معاد.</p>
+          <button class="btn btn-call" type="button" data-call>كلّمي سوكا</button>
+          <p class="mic" data-mic-status role="status">هيطلب إذن الميكروفون لما تبدأ المكالمة مع سوكا</p>
+        </header>
+      </section>
+      <section class="panel" aria-labelledby="work-title">
+        <h2 id="work-title">سوكا تساعد يمنى في</h2>
+        <div class="chips">
+          <button class="chip" type="button" data-line="يا سوكا، محتاجة أفكار محتوى عن الذكاء الاصطناعي لشغل يمنى.">
+            <span class="chip-mark" aria-hidden="true"></span>
+            أفكار محتوى لزوم AI
+          </button>
+          <button class="chip" type="button" data-line="يا سوكا، اكتبي سكريبت شورت قصير ومظبوط ليمنى.">
+            <span class="chip-mark" aria-hidden="true"></span>
+            كتابة سكريبت شورت
+          </button>
+          <button class="chip" type="button" data-line="يا سوكا، ساعديني أرد على عميل بلباقة وسرعة.">
+            <span class="chip-mark" aria-hidden="true"></span>
+            رد على عميل
+          </button>
+          <button class="chip" type="button" data-line="يا سوكا، جهزي نقاط عرض سعر أو بروبوزال مختصر.">
+            <span class="chip-mark" aria-hidden="true"></span>
+            عرض سعر/بروبوزال
+          </button>
+          <button class="chip" type="button" data-line="يا سوكا، رتبيلي يوم يمنى والمواعيد المهمة.">
+            <span class="chip-mark" aria-hidden="true"></span>
+            تنظيم يومي
+          </button>
+          <button class="chip" type="button" data-line="يا سوكا، استقبلي العميل، سجلي الطلب وبيانات التواصل، ومن غير ما تعدي بسعر أو معاد.">
+            <span class="chip-mark" aria-hidden="true"></span>
+            استقبال العملاء
+          </button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>إزاي تتكلم مع سوكا</h2>
+        <ol class="steps">
+          <li>
+            <span class="num" aria-hidden="true">١</span>
+            <span>اسمح للميكروفون لما يظهر طلب الإذن</span>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">٢</span>
+            <span>اضغطي كلّمي سوكا أو اختاري مهمة</span>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">٣</span>
+            <span>اتكلم مع سوكا باللهجة المصرية</span>
+          </li>
+        </ol>
+        <div class="actions">
+          <button class="btn btn-share" type="button" data-share>مشاركة الرابط</button>
+          <a
+            class="btn btn-ghost"
+            href="https://elevenlabs.io/app/talk-to?agent_id=agent_9201m9m8ht0rexx9cw3m07m7f7mc"
+            target="_blank"
+            rel="noopener noreferrer"
+          >فتح المحادثة مباشرة</a>
+          <p class="share-status" data-share-status role="status"></p>
+        </div>
+      </section>
+    </main>
+
+    <p class="toast" data-toast role="status" hidden></p>
+
+    <elevenlabs-convai
+      agent-id="agent_9201m9m8ht0rexx9cw3m07m7f7mc"
+      variant="compact"
+      start-collapsed="always"
+      avatar-orb-color-1="#00BBD0"
+      avatar-orb-color-2="#7C5CFF"
+      syntax-highlight-theme="dark"
+      text-contents='{"main_label":"كلّمي سوكا","start_call":"ابدئي المكالمة","end_call":"إنهاء","listening_status":"سوكا بتسمعك","speaking_status":"سوكا بتتكلم","connecting_status":"بتوصل…","expand":"توسيع","collapse":"تصغير","open_chat":"افتحي المحادثة","input_placeholder":"اكتبي رسالة…","new_call":"مكالمة جديدة"}'
+    ></elevenlabs-convai>
+    <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+    <script src="orb.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
