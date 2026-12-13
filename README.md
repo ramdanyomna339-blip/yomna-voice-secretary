@@ -1,6 +1,6 @@
 # سوكا — سكرتيرة يمنى الصوتية
 
-Static PWA for **سوكا** (Soka), Yomna Ramdan's Egyptian Arabic voice secretary. The page embeds a public ElevenLabs Conversational AI widget, a holographic portrait, work shortcuts, and share / direct-call actions. No API keys or secrets are in the repo.
+Static PWA for **سوكا** (Soka), Yomna Ramdan's Egyptian Arabic voice secretary. The page embeds a public ElevenLabs Conversational AI widget, an abstract holographic core, work shortcuts, and share / direct-call actions. No API keys or secrets are in the repo.
 
 ## Agent
 
@@ -10,7 +10,7 @@ Static PWA for **سوكا** (Soka), Yomna Ramdan's Egyptian Arabic voice secreta
 - Voice: Yasmine (`ar-egyptian`, Egyptian Arabic, `eleven_flash_v2_5`)
 - Direct link: https://elevenlabs.io/app/talk-to?agent_id=agent_9201m9m8ht0rexx9cw3m07m7f7mc
 
-سوكا answers in Egyptian Arabic, takes the caller's name, reason, and contact number, and passes the message to Yomna. Work chips copy a suggested opening line and start the real call. They do not pretend to run a separate tool.
+With Yomna, سوكا is a work assistant for AI content ideas, short scripts, client replies, quotes, and the day's plan. With clients, she is a receptionist: she records the request and contact details and does not promise a price or a deadline. Work chips copy a suggested opening line and start the real call.
 
 ## Cloudflare Pages
 

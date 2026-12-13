@@ -170,16 +170,22 @@
       }
     }
     var buttons = root.querySelectorAll("button");
+    var fallback = null;
     for (var i = 0; i < buttons.length; i += 1) {
       var button = buttons[i];
       var box = button.getBoundingClientRect();
       if (box.width < 8 || box.height < 8) continue;
       var label = (button.textContent || "").replace(/\s+/g, " ");
       if (/إنهاء|End/.test(label)) return true;
-      if (/بدء|Start|مكالم/.test(label)) {
+      if (/بدء|Start|مكالم|كلّم/.test(label)) {
         button.click();
         return true;
       }
+      if (!fallback) fallback = button;
+    }
+    if (fallback) {
+      fallback.click();
+      return true;
     }
     return false;
   }
@@ -300,6 +306,12 @@
   document.querySelectorAll(".chip").forEach(function (chip) {
     chip.addEventListener("click", onChip);
   });
+  var callButton = document.querySelector("[data-call]");
+  if (callButton) {
+    callButton.addEventListener("click", function () {
+      if (!pressStart()) showToast("اضغطي زر سوكا تحت عشان تبدئي المكالمة.");
+    });
+  }
   if (shareButton) shareButton.addEventListener("click", onShare);
   watchMic();
   watchWidget();

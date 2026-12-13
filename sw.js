@@ -1,9 +1,10 @@
-var CACHE = "soka-shell-v2";
+var CACHE = "soka-shell-v3";
 var SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
+  "./orb.js",
   "./manifest.webmanifest",
   "./icons/icon.svg",
   "./icons/icon-192.png",
@@ -46,6 +47,7 @@ function isShell(url) {
     path === "/index.html" ||
     path === "/styles.css" ||
     path === "/app.js" ||
+    path === "/orb.js" ||
     path === "/manifest.webmanifest" ||
     path.indexOf("/icons/") === 0
   );
