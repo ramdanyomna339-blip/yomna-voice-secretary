@@ -202,13 +202,17 @@
     var raf = 0;
 
     function resize() {
-      var rect = canvas.getBoundingClientRect();
+      var cssW = canvas.clientWidth;
+      var cssH = canvas.clientHeight;
+      if (cssW < 2 || cssH < 2) return;
       var dpr = Math.min(window.devicePixelRatio || 1, 1.75);
-      var width = Math.max(2, Math.round(rect.width * dpr));
-      var height = Math.max(2, Math.round(rect.height * dpr));
+      var width = Math.max(2, Math.round(cssW * dpr));
+      var height = Math.max(2, Math.round(cssH * dpr));
       if (canvas.width !== width || canvas.height !== height) {
         canvas.width = width;
         canvas.height = height;
+        canvas.style.width = "100%";
+        canvas.style.height = "100%";
       }
       gl.viewport(0, 0, canvas.width, canvas.height);
     }
@@ -271,10 +275,14 @@
     var running = true;
 
     function resize() {
-      var rect = canvas.getBoundingClientRect();
+      var cssW = canvas.clientWidth;
+      var cssH = canvas.clientHeight;
+      if (cssW < 2 || cssH < 2) return;
       var dpr = Math.min(window.devicePixelRatio || 1, 1.75);
-      canvas.width = Math.max(2, Math.round(rect.width * dpr));
-      canvas.height = Math.max(2, Math.round(rect.height * dpr));
+      canvas.width = Math.max(2, Math.round(cssW * dpr));
+      canvas.height = Math.max(2, Math.round(cssH * dpr));
+      canvas.style.width = "100%";
+      canvas.style.height = "100%";
     }
 
     function frame(now) {

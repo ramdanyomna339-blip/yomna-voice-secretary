@@ -22,12 +22,15 @@
 
 html {
   background: var(--bg);
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
   min-height: 100dvh;
-  overflow-x: hidden;
+  max-width: 100%;
+  overflow-x: clip;
   color: var(--ink);
   font-family: "IBM Plex Sans Arabic", "Geeza Pro", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
   font-weight: 400;
@@ -46,8 +49,12 @@ body {
 
 .field {
   position: fixed;
-  inset: auto 0 0;
+  z-index: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
   height: 42vh;
+  overflow: hidden;
   pointer-events: none;
   background-image:
     linear-gradient(rgba(111, 240, 255, 0.16) 1px, transparent 1px),
@@ -61,7 +68,10 @@ body {
 
 main {
   position: relative;
+  z-index: 1;
   width: min(480px, 100%);
+  max-width: 100%;
+  min-width: 0;
   margin: 0 auto;
   display: grid;
   gap: 12px;
@@ -69,6 +79,8 @@ main {
 
 .panel {
   position: relative;
+  min-width: 0;
+  max-width: 100%;
   padding: 18px 16px 16px;
   border-radius: 28px;
   background:
@@ -133,15 +145,25 @@ h2,
   text-align: center;
 }
 
-.hero { perspective: 980px; }
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+  perspective: 980px;
+}
+
+.hero > * {
+  max-width: 100%;
+}
 
 .holo {
   position: relative;
-  width: min(188px, 58vw);
+  width: min(188px, 100%);
   aspect-ratio: 1;
   margin: 2px auto 12px;
   transform: rotateX(calc(var(--tilt-x) * 0.55deg)) rotateY(calc(var(--tilt-y) * 0.7deg));
-  transform-style: preserve-3d;
   transition: transform 0.7s cubic-bezier(0.22, 1.15, 0.36, 1);
 }
 
@@ -155,6 +177,7 @@ h2,
 .core {
   width: 100%;
   height: 100%;
+  max-width: 100%;
   display: block;
 }
 
@@ -283,6 +306,9 @@ h1 {
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
   margin: 12px 0 0;
   padding: 0;
   list-style: none;
@@ -307,23 +333,11 @@ h1 {
   justify-content: stretch;
 }
 
-@media (max-width: 720px) {
-  .chips {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    overflow-x: auto;
-    padding-bottom: 2px;
-    scrollbar-width: none;
-  }
-
-  .chip {
-    flex: 0 0 auto;
-    white-space: nowrap;
-  }
-}
-
 .chip {
   flex: 1 1 calc(50% - 8px);
+  max-width: calc(50% - 4px);
+  min-width: 0;
+  white-space: normal;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -478,7 +492,13 @@ h2 {
 .toast[hidden] { display: none; }
 
 elevenlabs-convai {
+  position: fixed;
+  inset: 0;
   z-index: 50;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  margin: 0;
   --el-base: #12101c !important;
   --el-base-hover: #1c1830 !important;
   --el-base-active: #262038 !important;

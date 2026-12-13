@@ -1,4 +1,4 @@
-var CACHE = "soka-shell-v3";
+var CACHE = "soka-shell-v4";
 var SHELL = [
   "./",
   "./index.html",
